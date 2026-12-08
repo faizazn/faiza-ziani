@@ -1,681 +1,432 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faiza Ziani — Web Developer</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>Faiza Ziani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<style>
-/*blogs section start*/
-.slider-wrapper {
-    overflow: hidden;
-    max-width: 1000px;
-    margin: 0 70px 55px;
-  }
-  
-  .card-list .card-item {
-    height: auto;
-    user-select: none;
-    padding: 35px;
-    display: flex;
-    
-    flex-direction: column;
-    max-width: 240px; /*change this valeur*/
-    width: 10%;
-    justify-content: center;
-    border-radius: 30px 0 30px 0;
-    backdrop-filter: blur(30px);
-    background: #ffffff33;
-    
-    border: 1px solid #ffffff80;
-  }
-  .card-list .card-item .message-button:hover {
-    background: #ffffff1a;
-    border: 2px solid #fff;
-    color: #fff;
-  }
-  .slider-wrapper .swiper-pagination-bullet {
-    background: #fff;
-    height: 13px;
-    width: 13px;
-    opacity: 0.5;
-  } 
-  .slider-wrapper .swiper-pagination-bullet-active {
-    opacity: 1;
-  }
-  .slider-wrapper .swiper-slide-button {
-    color: #fff;
-    margin-top: -35px;
-    transition: 0.5s;
-  }
-  .blog_content {
-    
-    height: 210px;
-    width: 250px;
-  }
-  .blog_content h1 {
-    margin: 0 0 1rem 0;
-    font-size: 1.5rem;
-    
-    color: #fff;
-  }
-  
-  .blog_content p {
-    margin: 0 0 2rem 0;
-    font-size: 1.3rem;
-    
-    color: whitesmoke;
-  }
-  
-  .btn_primary {
-    border: none;
-    outline: none;
-    background: #769EAF;
-    padding: .6rem .6rem;
-    border-radius: 30px;
-    color: white;
-    font-size: 1.2rem;
-    
-    transition: all 0.2s ease-in;
-    text-decoration: none;
-  }
-  
-  .blog_content .btn_primary:hover {
-    color: #fff;
-    background-color: transparent;
-    border: 1px solid #fff;
-  }
-  @media (max-width: 768px) {
-    .slider-wrapper {
-      margin: 0 20px 40px;
-      padding: 0 30px;
-    }
-  }
-  /*blogs section end*/
-</style>
 <body>
-    <div class="container">
-       <header id="navbar">
-        <nav>
-            <div class="logo"><a href=""></a></div>
 
-            <ul>
-                <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#testimonial">Testimonials</a></li>
-                <li><a href="#contactt">Contact</a></li>
-            </ul>
-        </nav>
-       </header>
-        <div class="content" id="home">
-            <div class="text">
-                <h3>Hello my Name is <br><br><span class="name" style="text-shadow: 2px 2px 4px #fff;">𝓕𝓪𝓲𝔃𝓪 𝓩𝓲𝓪𝓷𝓲</span> <br><br>And I'm a Web Developer</h3><br>
-                <div class="media">
-                    <i class="fa-brands fa-facebook"></i>
-                    <a href="https://www.linkedin.com/in/faiza-ziani-103a361b5/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://github.com/faizazn/" target="_blank"><i class="fa-brands fa-github"></i></a>
-                    <i class="fa-regular fa-envelope"></i>
-                </div><br>
-                <a href="cv_faiza.pdf" download="">
-                  <button class="download">Download CV <i class="fa-regular fa-circle-down"></i></button>
-              </a>
-            </div>
-            <div class="image">
-                <div class="box">
-                  <img src="profile.png" alt="">
-            </div>
-            </div>
-        </div>
-        <div class="about" id="about">
-           
-            <div class="text">
-                <div class="about_header">
-                    <h1>About <span>Me</span></h1>
-                </div>
-                <p>Hello, My name is faiza ziani and i am an experienced web developer with 3 years of experience in field. For the last three years, I have been working as a freelance web developer, helping clients bring their ideas to life through functional and aesthetically pleasing websites. My experience spans creating dynamic web applications, and customized solutions that meet the unique needs of each project. So if you are seeking for professional work, feel free to contact me Thank You :)</p>
-            </div>
-        </div>
-<div class="inner" id="skills">
-    <div class="header">
-        <h1 style="font-size: 2rem;"><span>My</span> Skills</h1>
-    </div>
-    <div class="skills">
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://cdn-icons-png.flaticon.com/256/174/174854.png" alt="">
-                </div>
-                <h3>HTML 5</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://delta-dev-software.fr/wp-content/uploads/2024/05/CSS-Logo.png" alt="">
-                </div>
-                <h3>CSS 3</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1200px-Unofficial_JavaScript_logo_2.svg.png" alt="">
-                </div>
-                <h3>Javascript</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/640px-PHP-logo.svg.png" alt="">
-                </div>
-                <h3>PHP</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://upload.wikimedia.org/wikipedia/fr/6/62/MySQL.svg" alt="">
-                </div>
-                <h3>MySql</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/800px-Bootstrap_logo.svg.png" alt="">
-                </div>
-                <h3>Bootstrap</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-            <div class="skill-title">
-                <div class="img">
-                    <img class="skill-icon" src="https://download.logo.wine/logo/Laravel/Laravel-Logo.wine.png" alt="">
-                </div>
-                <h3>Laravel</h3>
-            </div>
-        </div>
-        <div class="skill-box">
-          <div class="skill-title">
-              <div class="img">
-                  <img class="skill-icon" src="https://seeklogo.com/images/T/tailwind-css-logo-5AD4175897-seeklogo.com.png" alt="">
-              </div>
-              <h3>Tailwind</h3>
-          </div>
-      </div>
-        <div class="skill-box">
-          <div class="skill-title">
-              <div class="img">
-                  <img class="skill-icon" src="https://goldeneagle.ai/static/images/technology/react.png" alt="">
-              </div>
-              <h3>ReactJS</h3>
-          </div>
-      </div>
-    </div>
-    <div class="header">
-        <h1 style="font-size: 2rem;">My <span>Recent</span> Projects</h1>
-    </div>
-        <div class="portfolio" id="portfolio" style="">
-           <div class="gallery">
-              <div class="project-img"  data-name="website">
-                 <img src="https://t3.ftcdn.net/jpg/03/45/29/56/360_F_345295622_gUzV6dU09syTrk49uSabBvhaEDBlJeFp.jpg" style="height: 100%;" alt="">
-                 <div class="overlay">
-                    <h4>PHP Learn & Quiz website</h4>
-                    <p>create with html css js php and mysql</p>
-                     <p>admin email : admin@gmail.com</p>
-                     <p>admin password : admin99</p>
-                    <div class="action-area">
-                       <a href="http://php25st.lovestoblog.com/" class="btn btn-light" target="_blank">Live Demo</a>
-                    </div>
-                 </div>
-              </div>
-              <div class="project-img" data-name="application">
-                 <img src="https://png.pngtree.com/thumb_back/fh260/background/20220311/pngtree-bed-rest-bedroom-five-star-hotel-image_990208.jpg" style="height: 100%;" alt="">
-                 <div class="overlay">
-                    <h4>Hotel Website</h4>
-                    <p>Create with html css bootstrap and javascript</p><br>
-                    <div class="action-area">
-                       <a href="https://faizazn.github.io/hotel-booking/" target="_blank" class="btn btn-light">Live Demo</a>
-                    </div>
-                 </div>
-              </div>
-              <div class="project-img" data-name="blog">
-                 <img src="data:image/jpeg;base64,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" style="height: 100%;" alt="">
-                 <div class="overlay">
-                    <h4>Car Rental website</h4>
-                    <p>Create with html and css</p><br>
-                    <div class="action-area">
-                       <a href="https://faizazn.github.io/car-rental/" target="_blank" class="btn btn-light" target="_blank">Live Demo</a>
-                    </div>
-                 </div>
-              </div>
-             
-              <div class="project-img" data-name="website">
-                 <img src="https://i.pinimg.com/originals/bf/0b/7e/bf0b7e3542939af59722b4f8b78c74de.jpg" style="height: 100%;" alt="">
-                 <div class="overlay">
-                    <h4>Company Website</h4>
-                    <p>Create with html css and javascript</p><br>
-                    <div class="action-area">
-                       <a href="https://faizazn.github.io/company/" class="btn btn-light" target="_blank">Live Demo</a>
-                    </div>
-                 </div>
-              </div>
-              <div class="project-img" data-name="application">
-                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGqxcuR3l3s61z5D32NtYn212JjyQLvF_45A&s" style="height: 100%;" alt="">
-                 <div class="overlay">
-                    <h4>Faculty management application</h4>
-                    <p>Create with html css php and mysql</p>
-                     <p>admin email : admin@gmail.com</p>
-                     <p>admin password : admin123</p>
-                    <div class="action-area">
-                       <a href="http://students-management.great-site.net/index.php" target="_blank" class="btn btn-light">Live Demo</a>
-                    </div>
-                 </div>
-              </div>
-              <div class="project-img" data-name="application">
-                <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg" style="height: 100%;" alt="">
-                <div class="overlay">
-                   <h4>Restaurant Website</h4>
-                   <p>Create with html css tailwind and javascript</p><br>
-                   <div class="action-area">
-                      <a href="https://faizazn.github.io/restaurant/" target="_blank" class="btn btn-light">Live Demo</a>
-                   </div>
-                </div>
-             </div>
-               <div class="project-img" data-name="application">
-                <img src="https://www.figma.com/community/resource/f2876cc2-f8eb-4e23-942d-be0edcc08e69/thumbnail" style="height: 100%;" alt="">
-                <div class="overlay">
-                   <h4>Responsive Landing Page</h4>
-                   <p>Create with html css tailwind and ReactJS</p><br>
-                   <div class="action-area">
-                      <a href="https://landing-page-eight-liard.vercel.app/" target="_blank" class="btn btn-light">Live Demo</a>
-                   </div>
-                </div>
-             </div>
-           <div class="project-img" data-name="web">
-  <img src="https://media.licdn.com/dms/image/v2/D4D22AQEAhFjmNZ-t3Q/feedshare-shrink_800/feedshare-shrink_800/0/1731659263771?e=2147483647&v=beta&t=jjubMs6tg2egQzWp7ij0Z99HOPrPODGGGXdEOIseWk0" 
-       style="height: 100%;" alt="Site Web - Opti-Sun">
-  <div class="overlay">
-    <h4>Site Web - Opti-Sun</h4>
-    <p>Développement du site <strong>Opti-Sun</strong> incluant la conception, 
-       l’intégration front-end et le développement back-end avec <strong>PHP, MySQL, HTML, CSS</strong> et <strong>JavaScript</strong>.  
-       Le site comprend un tableau de bord d’administration pour gérer le contenu dynamiquement.</p>
-    <div class="action-area">
-      <a href="https://www.opti-sun.ch" target="_blank" class="btn btn-light">Live Demo</a>
-    </div>
-  </div>
-</div>
-<div class="project-img" data-name="web">
-  <img 
-    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR0atUbImNJbiksX3CiFX5_3-tSDS3Id1NWw&sg" 
-    style="height: 100%;" 
-    alt="CV Creator - Application Web"
-  >
+  <!-- ===================== NAVBAR ===================== -->
+  <header id="navbar">
+    <nav>
+      <a href="#home" class="logo">F<span>Z</span>.</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonial">Testimonials</a></li>
+        <li><a href="#contactt">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+  </header>
 
-  <div class="overlay">
-    <h4>CV Creator <span style="font-size:14px; color:#facc15;">(En cours)</span></h4>
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">👋 Hello, my name is</span>
+        <h1>Faiza <span class="gradient-text">Ziani</span></h1>
+        <h2> <span class="divider">•</span> Web Developer</h2>
+        <p class="hero-desc">
+          I design and build modern, high-performance websites and web apps —
+          from elegant front-ends to robust back-ends.
+        </p>
 
-    <p>
-      <strong>CV Creator</strong> est une application web permettant aux utilisateurs 
-      de créer et gérer leur CV en ligne.  
-      Le projet inclut l’authentification sécurisée, la vérification d’email 
-      et la connexion via Google.
-      <br><br>
-      <strong>Technologies :</strong> Laravel 12, 
-      Tailwind CSS, MySQL.
-    </p>
-
-    <div class="action-area">
-      <a href="#" class="btn btn-light disabled">Work in Progress</a>
-      <!-- plus tard :
-      <a href="https://cv-creator.com" target="_blank" class="btn btn-light">Live Demo</a>
-      -->
-    </div>
-  </div>
-</div>
-
-
-
-           </div>
+        <div class="hero-actions">
+          <a href="cv_faiza.pdf" download class="btn btn-primary">
+            Download CV <i class="fa-regular fa-circle-down"></i>
+          </a>
+          <a href="#contactt" class="btn btn-ghost">Get in touch</a>
         </div>
-    
-      <div class="container swiper" style="max-width: 1150px;" id="testimonial">
-        <div class="header">
-            <h1 style="font-size: 2rem;"><span>What</span> My <span>Clients</span> Say</h1>
-          </div><br><br>
-        <div class="slider-wrapper">
-          <div class="card-list swiper-wrapper">
-            <div class="card-item swiper-slide">
-               
-                    <div class="testimonial-author">
-                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                      <div>
-                          <h3>Mohamed chouk</h3>
-                      </div>
-                  </div>
-                      <p class="testimonial-text">"Faiza is very professionel and good communicator i recommand her without hesitation perfect work"</p><br>
-                    <div class="star">
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-  
-                    </div>                
-            </div>
-    
-            <div class="card-item swiper-slide">
-                    <div class="testimonial-author">
-                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                      <div>
-                          <h3>Amir Ben Lagha</h3>
-                      </div>
-                  </div>
-                      <p class="testimonial-text">"Very professional and attentive, the job is very well done. I highly recommend her"</p><br>
-                    <div class="star">
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-  
-                    </div>
-                    </div>
-            
-    
-            <div class="card-item swiper-slide">
-                    <div class="testimonial-author">
-                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                      <div>
-                          <h3>Kenan Sunbul</h3>
-                      </div>
-                  </div>
-                      <p class="testimonial-text">"Very fast and just perfect! Thank you very much !"</p><br>
-                   <div class="star">
-                    <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                    <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                    <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                    <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                    <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
 
-                   </div>
-                    </div>
-    
-            <div class="card-item swiper-slide">
-                    <div class="testimonial-author">
-                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                      <div>
-                          <h3>Antoine Breuzet</h3>
-                      </div>
-                  </div>
-                      <p class="testimonial-text">"Perfect !!!!"</p><br>
-                      <div class="star">
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                      </div>
-            </div>
-    
-            <div class="card-item swiper-slide">
-                    <div class="testimonial-author">
-                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                      <div>
-                          <h3>Pierre Fouquer</h3>
-                      </div>
-                  </div>
-                      <p class="testimonial-text">"Je recommande Madame Ziani qui est très professionnelle, agréable et rapide dans son travail. Merci beaucoup :)"</p><br>
-                     <div class="star">
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                     </div>
-                  </div>
-                  <div class="card-item swiper-slide">
-                        <div class="testimonial-author">
-                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                          <div>
-                              <h3>Khalid Abdullah Alamri</h3>
-                          </div>
-                      </div>
-                          <p class="testimonial-text">"fast delivery and nice work and nice person faiza"</p><br>
-                         <div class="star">
-                            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                         </div>
-                      </div>
-                      <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Lilya Bouali</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"Je recommande Faiza qui est très agréable et rapide dans son travail."</p><br>
-                             <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star-half-stroke" style="color: #FFD43B;"></i>
-                          </div>
-                      </div>
-                      <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Russell Richards</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"Very helpful and made an amazingly designed website for my production business. Highly recommend"</p><br>
-                              <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                              </div>
-                       </div>
-                       <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Mohamed Abdoulaye Dioum</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"Very good skills and communisation"</p><br>
-                             <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-regular fa-star" style="color: #FFD43B;"></i>   
-                             </div>                  
-                             </div>
-                      
-                       <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Johannes</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"It was a great pleasure working with Faiza Ziani. She was very quick and efficient in handling the workflow. Moreover, her communication was impeccable, always pleasant and polite"</p><br>
-                             <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                             </div>
-                       </div>
-                       <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Parth Chunara</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"Faiza was very helpful, polite and professional on projects. will work with her again for sure :)"</p><br>
-                             <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                             </div>
-                       </div>
-                       <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Haseen Fuad</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"really good and helpful"</p><br>
-                              <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i> 
-                              </div>                   
-                      
-                       </div>
-               <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                              <div>
-                                  <h3>Huseyn Abdullayev</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"She completed the task on time and did an exceptional job creating a website for me. The quality of her work was outstanding, and I couldn't be more satisfied with the result"</p><br>
-                              <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i> 
-                              </div>                   
-                      
-                       </div>
-                       <div class="card-item swiper-slide">
-                            <div class="testimonial-author">
-                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdO2DCDcfM7yDAtEo797CkSw_njibgz-lOgw&s" alt="Author 1" class="author-photo">
-                                <div>
-                                  <h3>Jade Aubrey</h3>
-                              </div>
-                          </div>
-                              <p class="testimonial-text">"Très professionnelle, réponse rapide et travail parfait, merci :) Je recommande à 100% Faiza Ziani"</p><br>
-                              <div class="star">
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
-                              </div>
-                          </div>
-                       
-            </div>
-    
-           
-          </div>
-    
-          <div class="swiper-slide-button swiper-button-prev" style="color:#fff"></div>
-          <div class="swiper-slide-button swiper-button-next" style="color:#fff"></div>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/faiza-ziani-103a361b5/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/faizazn/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:faizaziani133@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
         </div>
       </div>
-    <!--contact section start-->
-<section class="contactt" id="contactt">
-    <div class="header">
-      <h1 style="font-size:2rem"><span>Contact</span> Me</h1>
-  </div><br><br>
-    <div class="wrapper">
-      <div class="contact-section">
-            <div class="contact-container">
-              <div class="contact-box">
-                <div class="contact-icon">
-                  <i class="far fa-envelope"></i>
-                </div>
-                <div class="contact-title">E-mail</div>
-                <div class="contact-desc">
-                  faizaziani133@gmail.com
-                </div>
-              </div>
-              <div class="contact-box">
-                <div class="contact-icon">
-                  <i class="fas fa-map"></i>
-                </div>
-                <div class="contact-title">Location</div>
-                <div class="contact-desc">
-                  Maroc , taza
-                </div>
-              </div>
-              <div class="contact-box">
-                <div class="contact-icon">
-                  <i class="fas fa-mobile-alt"></i>
-                </div>
-                <div class="contact-title">Mobile</div>
-                <div class="contact-desc">
-                 06 97 00 16 13
-                </div>
-              </div>
-            </div>
-          </div>
+
+      <div class="hero-image">
+        <div class="photo-frame">
+          <img src="profile.png" alt="Faiza Ziani" />
         </div>
+        <div class="blob"></div>
+      </div>
+    </div>
   </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="section-header">
+      <span class="eyebrow">Get to know me</span>
+      <h2>About <span class="gradient-text">Me</span></h2>
+    </div>
+    <div class="about-content">
+      <p>
+        I'm Faiza Ziani, an experienced web developer with 3+ years of hands-on
+        experience building functional and visually refined websites. As a
+        freelance developer, I've helped clients bring ideas to life through
+        dynamic web applications and tailored solutions designed around each
+        project's unique needs.
+      </p>
+      <p>
+        If you're looking for professional, reliable work — feel free to reach
+        out. Thank you for stopping by! 🙂
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="section-header">
+      <span class="eyebrow">What I work with</span>
+      <h2>My <span class="gradient-text">Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card"><img src="https://cdn-icons-png.flaticon.com/256/174/174854.png" alt="" /><h3>HTML5</h3></div>
+
+<div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+  <h3>CSS3</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+  <h3>JavaScript</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" />
+  <h3>PHP</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" />
+  <h3>Bootstrap</h3>
+</div>
+      <div class="skill-card"><img src="https://upload.wikimedia.org/wikipedia/fr/6/62/MySQL.svg" alt="" /><h3>MySQL</h3></div>
+      <div class="skill-card"><img src="https://download.logo.wine/logo/Laravel/Laravel-Logo.wine.png" alt="" /><h3>Laravel</h3></div>
+      <div class="skill-card"><img src="https://seeklogo.com/images/T/tailwind-css-logo-5AD4175897-seeklogo.com.png" alt="" /><h3>Tailwind</h3></div>
+      <div class="skill-card"><img src="https://goldeneagle.ai/static/images/technology/react.png" alt="" /><h3>ReactJS</h3></div>
+      <div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+  <h3>Node.js</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js" />
+  <h3>Express.js</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+  <h3>MongoDB</h3>
 </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="app.js"></script>
-    <script>
-     /* let currentSlide = 0;
-      
-      function showSlide(index) {
-          const slides = document.querySelectorAll('.slide');
-          const totalSlides = slides.length;
-      
-          if (index >= totalSlides) {
-              currentSlide = 0;
-          } else if (index < 0) {
-              currentSlide = totalSlides - 1;
-          } else {
-              currentSlide = index;
-          }
-      
-          const offset = -currentSlide * 100;
-          document.querySelector('.slider').style.transform = `translateX(${offset}%)`;
-      }
-      
-      function nextSlide() {
-          showSlide(currentSlide + 1);
-      }
-      
-      function prevSlide() {
-          showSlide(currentSlide - 1);
-      }
-      
-      document.addEventListener('DOMContentLoaded', () => {
-          showSlide(currentSlide);
-      });*/
-      
-      
-          </script>
-         
+  </section>
 
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section class="section" id="portfolio">
+    <div class="section-header">
+      <span class="eyebrow">Selected work</span>
+      <h2>Recent <span class="gradient-text">Projects</span></h2>
+    </div>
+
+    <div class="gallery">
+      <!-- Project 1 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="img/learn-coding.png" alt="PHP Learn & Quiz" />
+        </div>
+        <div class="project-body">
+          <h3>PHP Learn & Quiz</h3>
+          <p>HTML · CSS · JS · PHP · MySQL</p>
+         <p class="hint">Full site + admin dashboard for dynamic content</p>
+          <a href="https://learn-coding.great-site.net/user/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+      <!-- Project 8 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://media.licdn.com/dms/image/v2/D4D22AQEAhFjmNZ-t3Q/feedshare-shrink_800/feedshare-shrink_800/0/1731659263771?e=2147483647&v=beta&t=jjubMs6tg2egQzWp7ij0Z99HOPrPODGGGXdEOIseWk0" alt="Opti-Sun" />
+        </div>
+        <div class="project-body">
+          <h3>Opti-Sun Website</h3>
+          <p>PHP · MySQL · HTML · CSS · JS</p>
+          <p class="hint">Full site + admin dashboard for dynamic content</p>
+          <a href="https://www.opti-sun.ch" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+<!-- Project 5 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGqxcuR3l3s61z5D32NtYn212JjyQLvF_45A&s" alt="Faculty Management" />
+        </div>
+        <div class="project-body">
+          <h3>Faculty Management App</h3>
+          <p>HTML · CSS · PHP · MySQL</p>
+          <p class="hint">admin@admin.com / admin123</p>
+          <a href="http://students-management.great-site.net/index.php" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+       <!-- Project 9 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR0atUbImNJbiksX3CiFX5_3-tSDS3Id1NWw&sg" alt="CV Creator" />
+        </div>
+        <div class="project-body">
+          <h3>CV Creator <span class="badge">In progress</span></h3>
+          <p>Laravel 12 · Tailwind · MySQL</p>
+          <p class="hint">Auth, email verification, Google login</p>
+          <span class="btn btn-sm btn-disabled">Coming soon</span>
+        </div>
+      </article>
+      <!-- Project 2 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="img/hotel-website.png" alt="Hotel Website" />
+        </div>
+        <div class="project-body">
+          <h3>Hotel Booking</h3>
+          <p>HTML · CSS · Bootstrap · JavaScript</p>
+          <a href="https://faizazn.github.io/hotel-booking/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="img/car-rental.png" alt="Car Rental" />
+        </div>
+        <div class="project-body">
+          <h3>Car Rental</h3>
+          <p>HTML · CSS</p>
+          <a href="https://faizazn.github.io/car-rental/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
       
+<article class="project-card">
+  <div class="project-thumb">
+    <img
+      src="https://i.pinimg.com/originals/bf/0b/7e/bf0b7e3542939af59722b4f8b78c74de.jpg"
+      alt="Corporate Website Project"
+    />
+  </div>
+
+  <div class="project-body">
+    <h3>Corporate Website</h3>
+    <p>HTML · CSS · JavaScript</p>
+    <p>
+      Designed and developed a corporate website for a freelance client,
+      focusing on responsive design and user-friendly navigation.
+    </p>
+    <span class="project-label">Freelance Project · 2022</span>
+  </div>
+</article>
+
+      <!-- Project 6 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg" alt="Restaurant" />
+        </div>
+        <div class="project-body">
+          <h3>Restaurant Website</h3>
+          <p>HTML · CSS · Tailwind · JS</p>
+          <a href="https://faizazn.github.io/restaurant/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 7 -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg" alt="Landing Page" />
+        </div>
+        <div class="project-body">
+          <h3>Responsive Landing Page</h3>
+          <p>HTML · Tailwind · ReactJS</p>
+          <a href="https://landing-page-eight-liard.vercel.app/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section" id="testimonial">
+    <div class="section-header">
+      <span class="eyebrow">Feedback</span>
+      <h2>What My <span class="gradient-text">Clients</span> Say</h2>
+    </div>
+
+    <div class="slider-wrapper">
+      <div class="card-list swiper-wrapper">
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Faiza is very professional and a good communicator. I recommend her without hesitation — perfect work."</p>
+          <div class="testimonial-author">
+            <div class="avatar">M</div>
+            <div><h4>Mohamed Chouk</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Very professional and attentive, the job is very well done. I highly recommend her."</p>
+          <div class="testimonial-author">
+            <div class="avatar">A</div>
+            <div><h4>Amir Ben Lagha</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Very fast and just perfect! Thank you very much!"</p>
+          <div class="testimonial-author">
+            <div class="avatar">K</div>
+            <div><h4>Kenan Sunbul</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Perfect!"</p>
+          <div class="testimonial-author">
+            <div class="avatar">A</div>
+            <div><h4>Antoine Breuzet</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Je recommande Madame Ziani, très professionnelle, agréable et rapide dans son travail. Merci beaucoup :)"</p>
+          <div class="testimonial-author">
+            <div class="avatar">P</div>
+            <div><h4>Pierre Fouquer</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Fast delivery, nice work, and a nice person."</p>
+          <div class="testimonial-author">
+            <div class="avatar">K</div>
+            <div><h4>Khalid Abdullah Alamri</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Je recommande Faiza, très agréable et rapide dans son travail."</p>
+          <div class="testimonial-author">
+            <div class="avatar">L</div>
+            <div><h4>Lilya Bouali</h4><span class="stars">★★★★☆</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Very helpful and made an amazingly designed website for my production business. Highly recommend."</p>
+          <div class="testimonial-author">
+            <div class="avatar">R</div>
+            <div><h4>Russell Richards</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Very good skills and communication."</p>
+          <div class="testimonial-author">
+            <div class="avatar">M</div>
+            <div><h4>Mohamed Abdoulaye Dioum</h4><span class="stars">★★★★☆</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"It was a great pleasure working with Faiza. She was quick and efficient, and her communication was impeccable — always pleasant and polite."</p>
+          <div class="testimonial-author">
+            <div class="avatar">J</div>
+            <div><h4>Johannes</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Faiza was very helpful, polite and professional. Will work with her again for sure :)"</p>
+          <div class="testimonial-author">
+            <div class="avatar">P</div>
+            <div><h4>Parth Chunara</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Really good and helpful."</p>
+          <div class="testimonial-author">
+            <div class="avatar">H</div>
+            <div><h4>Haseen Fuad</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"She completed the task on time and did an exceptional job creating a website for me. Outstanding quality — I couldn't be more satisfied."</p>
+          <div class="testimonial-author">
+            <div class="avatar">H</div>
+            <div><h4>Huseyn Abdullayev</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+
+        <div class="card-item swiper-slide">
+          <p class="testimonial-text">"Très professionnelle, réponse rapide et travail parfait. Je recommande à 100% Faiza Ziani."</p>
+          <div class="testimonial-author">
+            <div class="avatar">J</div>
+            <div><h4>Jade Aubrey</h4><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contactt">
+    <div class="section-header">
+      <span class="eyebrow">Let's talk</span>
+      <h2>Contact <span class="gradient-text">Me</span></h2>
+    </div>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:faizaziani133@gmail.com">
+        <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+        <h4>Email</h4>
+        <p>faizaziani133@gmail.com</p>
+      </a>
+      <a class="contact-card" href="tel:+212697001613">
+        <div class="contact-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+        <h4>Phone</h4>
+        <p>06 97 00 16 13</p>
+      </a>
+      <div class="contact-card">
+        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <h4>Location</h4>
+        <p>Taza, Morocco</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p>© <span id="year"></span> Faiza Ziani — Crafted with care.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
